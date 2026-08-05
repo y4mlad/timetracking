@@ -1,0 +1,670 @@
+/* =========================
+   GLOBAL
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Rubik',sans-serif;
+}
+
+body{
+    background:#0f1424;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:white;
+}
+
+.dashboard{
+
+    width:1120px;
+
+    display:grid;
+
+    grid-template-columns:260px repeat(3,255px);
+
+    grid-template-rows:repeat(2,245px);
+
+    gap:30px;
+
+}
+
+/* =========================
+   PROFILE
+========================= */
+
+.profile-card{
+
+    grid-row:1/3;
+
+    background:#1c1f4a;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.profile-top{
+
+    background:#5847eb;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    height:70%;
+
+}
+
+.profile-top img{
+
+    width:82px;
+    height:82px;
+
+    border-radius:50%;
+
+    border:3px solid white;
+
+    margin-bottom:40px;
+
+}
+
+.profile-top p{
+
+    color:#bdc1ff;
+
+    font-size:15px;
+
+    margin-bottom:10px;
+
+}
+
+.profile-top h1{
+
+    font-weight:300;
+
+    font-size:42px;
+
+    line-height:1.15;
+
+}
+
+.profile-bottom{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    padding:30px;
+
+}
+
+.profile-bottom button{
+
+    background:none;
+
+    border:none;
+
+    color:#7078c9;
+
+    text-align:left;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.profile-bottom button:hover{
+
+    color:white;
+
+}
+
+.profile-bottom .active{
+
+    color:white;
+
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+
+    position:relative;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.content{
+
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    background:#1c1f4a;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    height:82%;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.content:hover{
+
+    background:#34397b;
+
+}
+
+.top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.top h3{
+
+    font-weight:500;
+
+}
+
+.top span{
+
+    font-size:26px;
+
+    color:#bbc0ff;
+
+    cursor:pointer;
+
+}
+
+.content h1{
+
+    font-size:56px;
+
+    font-weight:300;
+
+    margin-bottom:12px;
+
+}
+
+.content p{
+
+    color:#bdc1ff;
+
+    font-size:16px;
+
+}
+/* =========================
+   CARD BACKGROUNDS
+========================= */
+
+.work{
+    background:#ff8b64;
+}
+
+.play{
+    background:#56c2e6;
+}
+
+.study{
+    background:#ff5c7c;
+}
+
+.exercise{
+    background:#4acf81;
+}
+
+.social{
+    background:#7536d3;
+}
+
+.selfcare{
+    background:#f1c65b;
+}
+
+/* =========================
+   ICON CONTAINER
+========================= */
+
+.icon{
+
+    display:flex;
+    justify-content:flex-end;
+
+    overflow:hidden;
+
+    height:85px;
+
+    padding-right:18px;
+
+}
+
+.icon img{
+
+    width:78px;
+
+    margin-top:-10px;
+
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.card .content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+}
+
+/* =========================
+   HOVER EFFECTS
+========================= */
+
+.card:hover .content{
+
+    background:#34397b;
+
+}
+
+.top span:hover{
+
+    color:white;
+
+}
+
+/* =========================
+   WORK CARD
+========================= */
+
+.work .icon img{
+
+    width:80px;
+
+}
+
+/* =========================
+   PLAY CARD
+========================= */
+
+.play .icon img{
+
+    width:78px;
+
+}
+
+/* =========================
+   STUDY CARD
+========================= */
+
+.study .icon img{
+
+    width:80px;
+
+}
+
+/* =========================
+   EXERCISE CARD
+========================= */
+
+.exercise .icon img{
+
+    width:78px;
+
+    margin-top:0;
+
+}
+
+/* =========================
+   SOCIAL CARD
+========================= */
+
+.social .icon img{
+
+    width:76px;
+
+}
+
+/* =========================
+   SELF CARE CARD
+========================= */
+
+.selfcare .icon img{
+
+    width:72px;
+
+}
+
+/* =========================
+   TEXT STYLES
+========================= */
+
+.content h1{
+
+    letter-spacing:-2px;
+
+}
+
+.content p{
+
+    line-height:1.5;
+
+}
+
+/* =========================
+   BUTTON TRANSITIONS
+========================= */
+
+.profile-bottom button{
+
+    transition:.25s ease;
+
+}
+
+.profile-bottom button.active{
+
+    color:white;
+
+}
+
+.profile-bottom button:not(.active):hover{
+
+    color:white;
+
+}
+
+/* =========================
+   CARD TRANSITIONS
+========================= */
+
+.card{
+
+    transition:.3s;
+
+}
+
+.content{
+
+    transition:.3s;
+
+}
+
+.icon img{
+
+    user-select:none;
+
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 1100px){
+
+    body{
+        padding:40px 20px;
+    }
+
+    .dashboard{
+
+        width:100%;
+
+        grid-template-columns:repeat(2,1fr);
+
+        grid-template-rows:auto;
+
+    }
+
+    .profile-card{
+
+        grid-row:auto;
+
+        grid-column:1/3;
+
+    }
+
+    .profile-top{
+
+        display:flex;
+        align-items:center;
+        gap:25px;
+        height:auto;
+    }
+
+    .profile-top img{
+
+        margin-bottom:0;
+    }
+
+    .profile-bottom{
+
+        flex-direction:row;
+
+        justify-content:space-around;
+
+        align-items:center;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:700px){
+
+    body{
+
+        padding:25px 15px;
+
+        align-items:flex-start;
+
+    }
+
+    .dashboard{
+
+        display:flex;
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .profile-card{
+
+        width:100%;
+
+    }
+
+    .profile-top{
+
+        display:flex;
+
+        align-items:center;
+
+        gap:20px;
+
+        padding:30px;
+
+    }
+
+    .profile-top img{
+
+        width:70px;
+        height:70px;
+    }
+
+    .profile-top h1{
+
+        font-size:26px;
+    }
+
+    .profile-bottom{
+
+        flex-direction:row;
+
+        justify-content:space-between;
+
+        padding:25px 30px;
+    }
+
+    .card{
+
+        width:100%;
+    }
+
+    .content{
+
+        padding:25px;
+    }
+
+    .top{
+
+        margin-bottom:20px;
+    }
+
+    .content h1{
+
+        font-size:36px;
+    }
+
+    .content p{
+
+        font-size:15px;
+    }
+
+}
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width:450px){
+
+    .profile-top{
+
+        flex-direction:row;
+
+    }
+
+    .profile-top h1{
+
+        font-size:22px;
+    }
+
+    .profile-bottom button{
+
+        font-size:16px;
+    }
+
+    .content{
+
+        padding:22px;
+    }
+
+    .content h1{
+
+        font-size:32px;
+    }
+
+}
+
+/* =========================
+   SMOOTH EFFECTS
+========================= */
+
+.card{
+
+    transition:.3s ease;
+}
+
+.content{
+
+    transition:.3s ease;
+}
+
+.profile-bottom button{
+
+    transition:.3s ease;
+}
+
+.profile-top img{
+
+    transition:.3s ease;
+}
+
+.profile-top img:hover{
+
+    transform:scale(1.05);
+}
+
+.content:hover{
+
+    transform:translateY(-3px);
+}
+
+.top span{
+
+    transition:.3s;
+}
+
+.top span:hover{
+
+    color:white;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#34397b;
+
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0f1424;
+}
